@@ -1,4 +1,3 @@
-## How to use
 After running the program and letting it finish generating the cache, you can:
 1) View/edit settings by pressing F2 or with the *Options->Settings* menu
 1) Select a console on the left, then use the filter field and/or the buttons to filter by region.
